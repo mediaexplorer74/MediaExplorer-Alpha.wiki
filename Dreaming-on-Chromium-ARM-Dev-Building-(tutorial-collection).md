@@ -1,0 +1,11 @@
+- [Chromium Embedded Framework Build Instructions for Google products](https://support.google.com/webdesigner/answer/10043691?hl=en)
+- [cef source code compilation basis](https://www.programmersought.com/article/32656598852/)
+- [Building CEF for arm64](https://magpcss.org/ceforum/viewtopic.php?f=6&t=16963)
+- [Chromium Embedded cross-compiling for ARM](https://stackguides.com/questions/25849665/chromium-embedded-cross-compiling-for-arm)
+- [Direct GPU buffer copy in CEF](https://wiki.nervtech.org/doku.php?id=public:projects:cef_direct_copy:cef_direct_copy)
+- [java-cef / BranchesAndBuilding](https://bitbucket.org/chromiumembedded/java-cef/wiki/BranchesAndBuilding.md)
+- [Construction of CEF3 applicable to MINGW](Construction of CEF3 applicable to MINGW)
+- [chromium embedded framework CEF3 cross-compile for arm](https://stackoverflow.com/questions/30860536/chromium-embedded-framework-cef3-cross-compile-for-arm)
+- [компиляция libcef arm, Rus.](https://russianblogs.com/article/230413817/)
+- [VitalElement.CefGlue.Core Release 0.9.0-build32-alpha Port of CEFGlue to NetStandard1.6](https://libraries.io/nuget/VitalElement.CefGlue.Core/0.9.0-build32-alpha)
+
