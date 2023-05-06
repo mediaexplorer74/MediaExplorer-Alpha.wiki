@@ -8,4 +8,6 @@
 - [chromium embedded framework CEF3 cross-compile for arm](https://stackoverflow.com/questions/30860536/chromium-embedded-framework-cef3-cross-compile-for-arm)
 - [компиляция libcef arm, Rus.](https://russianblogs.com/article/230413817/)
 - [VitalElement.CefGlue.Core Release 0.9.0-build32-alpha Port of CEFGlue to NetStandard1.6](https://libraries.io/nuget/VitalElement.CefGlue.Core/0.9.0-build32-alpha)
+- [Enable CEF Arm64 build for Windows on Arm](https://bitbucket.org/chromiumembedded/cef/pull-requests/253)
+- [How to build chromium on Windows](https://github.com/intel/webml-polyfill/wiki/How-to-build-chromium-on-Windows)
 
