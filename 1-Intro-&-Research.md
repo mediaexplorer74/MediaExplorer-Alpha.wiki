@@ -1,5 +1,13 @@
 # 1 Intro
 
+## The main goal 
+
+The _main goal_ is **re-imagine MediaExplorer as modern non-WebView-based browser - transformer** that uses:
+- flexible App Bar ( almost hide moe - semi-hide mode, full-size mode); 
+- flexible Search mode (URL / AI prompt / some futuristic thing);
+- Magic "Engine/Kernel presets" (NiL.JS / remote / edgeHTML / some AI connector)
+- AI connectors with different "skills" ( Ultra - Claude Fable or Opus / Rich - Perplexity Pro, Poor -- Openrouter free model, Asceti - some micro ONNX-based LLM )
+
 ## Research Envoding Handling
 
 I need to understand how MediaExplorer currently handles HTTP response encoding. Search the codebase for:
